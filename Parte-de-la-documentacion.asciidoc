@@ -1,0 +1,69 @@
+INDICE
+
+
+Introducción	2
+Abstract	2
+Fundamentación	2
+Objetivo general	2
+Planificación estratégica	3
+Políticas	3
+Reconocimiento	3
+
+
+
+
+
+
+
+
+
+
+
+Introducción
+
+Este proyecto está dirigido a diseñar e implementar un sistema informatizado orientado al control de alta, baja y modificación por medio de aplicación, utilizando bases de datos y todo el material necesario para el óptimo funcionamiento del establecimiento  y para que la misma tenga una buena gestión y control de sus movimientos dentro del mundo laboral.
+Para llevar a cabo este proyecto la escuela secundaria n°97 ofreció su cordial aporte en la utilización y prueba de este proyecto. A su vez, gracias a la participación de dicha escuela, pudimos obtener fácilmente datos reales y necesarios para hacer las diversas pruebas que son llevadas a cabo en el proceso de elaboración del sistema en general. 
+Los datos son previamente resguardados para evitar la pérdida de los mismos en caso de un mal funcionamiento del sistema, o en la etapa de prueba. Gracias a esto se pueden hacer todas las pruebas necesarias con total confianza y respaldo.
+
+
+Optamos por el desarrollo de TSPy para poder facilitar la gestión del establecimiento, optimizando su gestión laboral. Para ello nos vimos en la misión de brindar nuestros servicios a la escuela secundaria n°97.
+
+Objetivo general
+
+Crear un sistema informatizado que permita almacenar información de los alumnos inscriptos, etc. para llevar un mejor control.
+
+Permitirá también ofrecer al establecimiento  una tabla donde estarán los datos de los tutores de cada estudiante   que  permitirá  tener un control  para poder realizar llamadas de urgencia por algún hecho en particular para  cada alumno.
+
+
+
+El sistema se encargara de gestionar
+ 
+-	 Alumnos
+
+      -     Tutores 
+         
+-	 Legajo 
+
+-	 Calificación 
+
+-	Materia
+
+
+
+Planificación estratégica
+
+El establecimiento tiene la visión de llegar  a sustituir y eliminar el sistema de papel  que perjudica y retrasa la gestión del establecimiento, para ello se realizarán estadísticas y controles que provean datos relevantes que supongan una ayuda para la mejora de servicio, calidad  de sus. Contará con choferes profesionales, idóneos, de buena estima, personalidad y responsabilidad. Para ello se irán cumpliendo objetivos mínimos que realizaran un ascenso de la empresa a niveles superiores sobre la competencia, dejando una brecha entre sus servicios y los de sus competidores en el área.
+Contará con varias sucursales distribuidas en puntos estratégicos de todo el país. Las cuales tendrán categorías según su zona y la gama de clientes que le correspondan, ofreciendo distintas promociones a los viajes a realizar en las distintas épocas del año.
+ 
+
+
+Descripción
+
+Sistema de Gestión que se encargara de todo lo referente dentro de la escuela Secundaria. El sistema está pensado en base a un pedido que realizó el director de la E.E.S. Nº 97, Andrés Avelino Martínez. Dicho sistema gestionara tanto los alumnos, como todo el personal de la planta, incluyendo sus datos completos y pretende solventar todos aquellos pedidos que requieren de datos precargados en el sistema, como listado de alumnos, anexos para excursiones y demás. El sistema utiliza el lenguaje Python para aprovechar cualquier plataforma y el uso de Web2py para mantenerlo online al sistema el mayor tiempo posible y que sea posible de gestionar desde cualquier parte del mundo.
+
+
+
+
+
+       
+          
